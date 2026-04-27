@@ -1,0 +1,286 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.openssh.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "name": "openssh",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openssh"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "9.9p2-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b35f0aa11d0ce46d3c60d7640dee8bb49229f6eaae9d3ed3b5244bd993e72047"
+        }
+      ],
+      "purl": "pkg:rpm/openssh@9.9p2-2",
+      "type": "library",
+      "version": "9.9p2-2"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91aadb603e08cc285eddf965e1199d02585fa94d994d6cae5b41e1721e215673"
+        }
+      ],
+      "name": "openssh-9.9p2.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-9.9p2.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openssh-9.9p2.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "efc5cf5e700036acdae0602bc551f71adf9a29af8b85505db7195382fc475f03"
+        }
+      ],
+      "name": "sshd.socket",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "sshd.socket"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sshd.socket"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9233e23c1cc89316630ce25e14403f8cdb8503cf4235cc1d864770b5b56e28d2"
+        }
+      ],
+      "name": "sshd.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "sshd.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sshd.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "331515a4fb37951122ac8447111b126368386a49ac429f500fe3819ba25a70be"
+        }
+      ],
+      "name": "sshd-keygen.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "sshd-keygen.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sshd-keygen.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9b09062101af01c705943cb421dff8531c9bf83fe8f7ef8d2294073225ffb93e"
+        }
+      ],
+      "name": "sshdat.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "sshdat.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sshdat.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a5a14f8f5b180c6f84e8b7f7ba3ddb99f0d9b0da2aacb056de9000a4f489d18"
+        }
+      ],
+      "name": "openssh.sysusers.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "openssh.sysusers.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openssh.sysusers.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5e86a742d82aea2bd1aae8efd4cd4a79c802d76dfca74ddbb4ac3fc47e120e3b"
+        }
+      ],
+      "name": "50-niceos.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "6"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "50-niceos.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "50-niceos.conf"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.openssh.com"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "name": "openssh",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "openssh"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "9.9p2-2"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "b35f0aa11d0ce46d3c60d7640dee8bb49229f6eaae9d3ed3b5244bd993e72047"
+        }
+      ],
+      "purl": "pkg:rpm/openssh@9.9p2-2",
+      "type": "library",
+      "version": "9.9p2-2"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

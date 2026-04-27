@@ -1,0 +1,69 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "openssh",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "9.9p2-2",
+        "old": "9.9p2-2"
+      },
+      "name": {
+        "changed": false,
+        "new": "openssh",
+        "old": "openssh"
+      },
+      "release": {
+        "changed": false,
+        "new": "2",
+        "old": "2"
+      },
+      "version": {
+        "changed": false,
+        "new": "9.9p2",
+        "old": "9.9p2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 7,
+      "old_total": 7,
+      "removed": [],
+      "unchanged": [
+        "50-niceos.conf",
+        "openssh-9.9p2.tar.gz",
+        "openssh.sysusers.conf",
+        "sshd-keygen.service",
+        "sshd.service",
+        "sshd.socket",
+        "sshdat.service"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3",
+      "exists_in_core": true,
+      "new_sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3",
+      "old_lock_sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+    },
+    "spec_file": "openssh.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "openssh",
+  "run_id": "20260427T175349Z"
+}

@@ -1,0 +1,114 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 7,
+    "total": 7
+  },
+  "items": [
+    {
+      "dst_name": "openssh-9.9p2.tar.gz",
+      "gost12": "e5cd9c5fa076c48d4d9c1edfbdfcf508ce1e0155c6643b894312ebc6e2667948",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "openssh-9.9p2.tar.gz",
+      "remote_url": "https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-9.9p2.tar.gz",
+      "sha256": "91aadb603e08cc285eddf965e1199d02585fa94d994d6cae5b41e1721e215673",
+      "size": 1944499,
+      "token": "https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-9.9p2.tar.gz",
+      "wanted": "openssh-9.9p2.tar.gz"
+    },
+    {
+      "dst_name": "sshd.socket",
+      "gost12": "16d7efc9648270a2a8cd6948a8ae8073c09afd0d4f639be4f1f629090e9dfff2",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "sshd.socket",
+      "remote_url": null,
+      "sha256": "efc5cf5e700036acdae0602bc551f71adf9a29af8b85505db7195382fc475f03",
+      "size": 102,
+      "token": "sshd.socket",
+      "wanted": "sshd.socket"
+    },
+    {
+      "dst_name": "sshd.service",
+      "gost12": "84963894adcc17fa7814514aaa1d20489c464ae92d2bb5061d26e563d0d06f80",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "sshd.service",
+      "remote_url": null,
+      "sha256": "9233e23c1cc89316630ce25e14403f8cdb8503cf4235cc1d864770b5b56e28d2",
+      "size": 245,
+      "token": "sshd.service",
+      "wanted": "sshd.service"
+    },
+    {
+      "dst_name": "sshd-keygen.service",
+      "gost12": "8ba9f205a823ea5865a5f1796627317583ebac2b0779c207c703a46bcaba21f4",
+      "index": 3,
+      "kind": "Source",
+      "pool_path": "sshd-keygen.service",
+      "remote_url": null,
+      "sha256": "331515a4fb37951122ac8447111b126368386a49ac429f500fe3819ba25a70be",
+      "size": 327,
+      "token": "sshd-keygen.service",
+      "wanted": "sshd-keygen.service"
+    },
+    {
+      "dst_name": "sshdat.service",
+      "gost12": "0b491eb6afc22478ba86f9c46b7cc9088fd040c8116872acb71271b18246883d",
+      "index": 4,
+      "kind": "Source",
+      "pool_path": "sshdat.service",
+      "remote_url": null,
+      "sha256": "9b09062101af01c705943cb421dff8531c9bf83fe8f7ef8d2294073225ffb93e",
+      "size": 179,
+      "token": "sshdat.service",
+      "wanted": "sshdat.service"
+    },
+    {
+      "dst_name": "openssh.sysusers.conf",
+      "gost12": "ef6c1c72ffc9a482dc231d4830f7b6632c032d1e534f047165a19657f086480f",
+      "index": 5,
+      "kind": "Source",
+      "pool_path": "openssh.sysusers.conf",
+      "remote_url": null,
+      "sha256": "8a5a14f8f5b180c6f84e8b7f7ba3ddb99f0d9b0da2aacb056de9000a4f489d18",
+      "size": 68,
+      "token": "openssh.sysusers.conf",
+      "wanted": "openssh.sysusers.conf"
+    },
+    {
+      "dst_name": "50-niceos.conf",
+      "gost12": "87c105e06bc35cbae9c66bc291016c7195d4bb4dda85744314ebc2a0489c64c9",
+      "index": 6,
+      "kind": "Source",
+      "pool_path": "50-niceos.conf",
+      "remote_url": null,
+      "sha256": "5e86a742d82aea2bd1aae8efd4cd4a79c802d76dfca74ddbb4ac3fc47e120e3b",
+      "size": 174,
+      "token": "50-niceos.conf",
+      "wanted": "50-niceos.conf"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "openssh",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "9.9p2-2",
+    "name": "openssh",
+    "release": "2",
+    "version": "9.9p2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "openssh.spec",
+    "gost12": "ce78d04f4df0bfb631f62d0b6b4c218b82400dc066a1b8c44ac2e3312e557f1e",
+    "preprocessed_sha256": "47197a4f7fe12f0b29b363b95618d5137ad3833b2dca427fcd824d40d19f4e4e",
+    "sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+  }
+}
