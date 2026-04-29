@@ -1,5 +1,11 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:openssh-9.9p2.tar.gz",
+    "sources_sha256_written",
+    "sources_gost_written",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "openssh",
     "package_fields": {
@@ -9,8 +15,8 @@
         "old": null
       },
       "evr": {
-        "changed": false,
-        "new": "9.9p2-2",
+        "changed": true,
+        "new": "9.9p2-3",
         "old": "9.9p2-2"
       },
       "name": {
@@ -19,8 +25,8 @@
         "old": "openssh"
       },
       "release": {
-        "changed": false,
-        "new": "2",
+        "changed": true,
+        "new": "3",
         "old": "2"
       },
       "version": {
@@ -30,10 +36,13 @@
       }
     },
     "sources": {
-      "added": [],
+      "added": [
+        "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch",
+        "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch"
+      ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
-      "new_total": 7,
+      "new_total": 9,
       "old_total": 7,
       "removed": [],
       "unchanged": [
@@ -48,10 +57,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3",
+      "changed_vs_lock": true,
+      "dst_sha256": "970f8a8c17ba3166b3138e959a2b144df93eda5fea65ecab53c91a6b3b05a059",
       "exists_in_core": true,
-      "new_sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3",
+      "new_sha256": "970f8a8c17ba3166b3138e959a2b144df93eda5fea65ecab53c91a6b3b05a059",
       "old_lock_sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
     },
     "spec_file": "openssh.spec",
@@ -65,5 +74,5 @@
   },
   "mode": "update",
   "package": "openssh",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260429T223241Z"
 }

@@ -23,20 +23,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "9.9p2-2"
+          "value": "9.9p2-3"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+          "value": "970f8a8c17ba3166b3138e959a2b144df93eda5fea65ecab53c91a6b3b05a059"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b35f0aa11d0ce46d3c60d7640dee8bb49229f6eaae9d3ed3b5244bd993e72047"
+          "value": "ae8f6e9aaee34cfb82e0dc6f3d1385dee2a5292a65b3f92b18c3def77da6d209"
         }
       ],
-      "purl": "pkg:rpm/openssh@9.9p2-2",
+      "purl": "pkg:rpm/openssh@9.9p2-3",
       "type": "library",
-      "version": "9.9p2-2"
+      "version": "9.9p2-3"
     },
     {
       "hashes": [
@@ -233,6 +233,62 @@
         }
       ],
       "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "44ef709facb329f785c10f9295cbfb0d0b71ce408264e4cf3741598e4333a457"
+        }
+      ],
+      "name": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1001"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "23d62c6da547bc733678981ce1327048b2c3007c42e528ff5deedc0ba9b5ede8"
+        }
+      ],
+      "name": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1002"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch"
+        }
+      ],
+      "type": "file"
     }
   ],
   "metadata": {
@@ -258,20 +314,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "9.9p2-2"
+          "value": "9.9p2-3"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+          "value": "970f8a8c17ba3166b3138e959a2b144df93eda5fea65ecab53c91a6b3b05a059"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "b35f0aa11d0ce46d3c60d7640dee8bb49229f6eaae9d3ed3b5244bd993e72047"
+          "value": "ae8f6e9aaee34cfb82e0dc6f3d1385dee2a5292a65b3f92b18c3def77da6d209"
         }
       ],
-      "purl": "pkg:rpm/openssh@9.9p2-2",
+      "purl": "pkg:rpm/openssh@9.9p2-3",
       "type": "library",
-      "version": "9.9p2-2"
+      "version": "9.9p2-3"
     },
     "tools": [
       {

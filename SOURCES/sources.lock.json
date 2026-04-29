@@ -1,8 +1,8 @@
 {
   "counts": {
-    "patches": 0,
+    "patches": 2,
     "sources": 7,
-    "total": 7
+    "total": 9
   },
   "items": [
     {
@@ -88,6 +88,30 @@
       "size": 174,
       "token": "50-niceos.conf",
       "wanted": "50-niceos.conf"
+    },
+    {
+      "dst_name": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch",
+      "gost12": "b1d5584b511d89019d820fd93242fca4edba5f9b1f06ad7f428100eb1edf59a8",
+      "index": 1001,
+      "kind": "Patch",
+      "pool_path": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch",
+      "remote_url": null,
+      "sha256": "44ef709facb329f785c10f9295cbfb0d0b71ce408264e4cf3741598e4333a457",
+      "size": 787,
+      "token": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch",
+      "wanted": "openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch"
+    },
+    {
+      "dst_name": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch",
+      "gost12": "887359f00d8a3245da6f2635e00875bf2f4760727681a1aaf6408d8cc211845c",
+      "index": 1002,
+      "kind": "Patch",
+      "pool_path": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch",
+      "remote_url": null,
+      "sha256": "23d62c6da547bc733678981ce1327048b2c3007c42e528ff5deedc0ba9b5ede8",
+      "size": 2103,
+      "token": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch",
+      "wanted": "openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch"
     }
   ],
   "lock_format": 2,
@@ -95,9 +119,9 @@
     "dir": "openssh",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "9.9p2-2",
+    "evr": "9.9p2-3",
     "name": "openssh",
-    "release": "2",
+    "release": "3",
     "version": "9.9p2"
   },
   "rpmspec_context": {
@@ -107,8 +131,8 @@
   },
   "spec": {
     "file": "openssh.spec",
-    "gost12": "ce78d04f4df0bfb631f62d0b6b4c218b82400dc066a1b8c44ac2e3312e557f1e",
-    "preprocessed_sha256": "47197a4f7fe12f0b29b363b95618d5137ad3833b2dca427fcd824d40d19f4e4e",
-    "sha256": "60558c9c3eb2a7a202917f85b593f546904b0cb302dba7106f6bf1b91bae00c3"
+    "gost12": "ca8d767bbec108af645d37176a1b4f82e9bf5de54858ff2f9ccc38916ead2912",
+    "preprocessed_sha256": "a06ece766dfc45fc0ed9dfcd19b47e4ecced9314aeef17bfdb64dca55bcb4bcb",
+    "sha256": "970f8a8c17ba3166b3138e959a2b144df93eda5fea65ecab53c91a6b3b05a059"
   }
 }

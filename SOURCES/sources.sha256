@@ -1,4 +1,6 @@
 5e86a742d82aea2bd1aae8efd4cd4a79c802d76dfca74ddbb4ac3fc47e120e3b  50-niceos.conf
+44ef709facb329f785c10f9295cbfb0d0b71ce408264e4cf3741598e4333a457  openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch
+23d62c6da547bc733678981ce1327048b2c3007c42e528ff5deedc0ba9b5ede8  openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch
 91aadb603e08cc285eddf965e1199d02585fa94d994d6cae5b41e1721e215673  openssh-9.9p2.tar.gz
 8a5a14f8f5b180c6f84e8b7f7ba3ddb99f0d9b0da2aacb056de9000a4f489d18  openssh.sysusers.conf
 331515a4fb37951122ac8447111b126368386a49ac429f500fe3819ba25a70be  sshd-keygen.service
