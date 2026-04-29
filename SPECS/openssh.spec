@@ -4,7 +4,7 @@
 
 Name:           openssh
 Version:        9.9p2
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Open source toolkit for secure remote authentication and data transfer
 Summary(ru):    Открытый набор инструментов для безопасной удаленной аутентификации и передачи данных
 License:        BSD
@@ -20,6 +20,8 @@ Source4:        sshdat.service
 Source5:        %{name}.sysusers.conf
 Source6:        50-niceos.conf
 
+Patch1001: openssh-9.9p2-CVE-2026-35385-scp-clear-setid-bits.patch
+Patch1002: openssh-9.9p2-CVE-2026-35414-principals-comma-matching.patch
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
@@ -238,6 +240,12 @@ fi
 %{_unitdir}/sshd@.service
 
 %changelog
+* Thu Apr 30 2026 Stanislav Belikov <niceos@ncsgp.ru> - 9.9p2-3
+- Backport upstream scp setuid/setgid clearing fix for CVE-2026-35385.
+- Backport upstream authorized_keys principals matching fix for CVE-2026-35414.
+- Triage CVE-2026-35386 as already fixed/not affected in NiceOS 9.9p2 code path:
+  command-line remote usernames are validated before use.
+- Keep OpenSSH on the NiceOS 5.2 pinned 9.9p2 line; do not update to 10.3.
 * Mon Feb 16 2026 NiceOS Team <niceos@ncsgp.ru> - 9.9p2-2
 - Added Include /etc/ssh/sshd_config.d/*.conf
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 9.9p2-1
